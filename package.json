@@ -4,7 +4,7 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start": "nodemon app.js --open "
+    "start": "node init && nodemon app.js --open "
   },
   "keywords": [],
   "author": "github.com/jahangir83",
